@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "functions",	# functions, and returning values
+    "GuessingGame",	# conditional checks, loops
+    "HelloFriend",	# basic rust program
+    "loops",	# more info on loop
+    "practice_problems",	# some extra problems consisting of combined topics 
+]
+resolver = "3"
