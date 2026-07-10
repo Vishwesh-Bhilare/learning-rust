@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello, world!");
+    println!("Practice problems (with solutions can be found in ./src/bin/)");
 }

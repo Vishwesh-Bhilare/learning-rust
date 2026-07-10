@@ -5,5 +5,6 @@ members = [
     "HelloFriend",	# basic rust program
     "loops",	# more info on loop
     "practice_problems",	# some extra problems consisting of combined topics 
+	"ownership", 	# concept of ownership
 ]
 resolver = "3"
